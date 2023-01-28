@@ -14,5 +14,5 @@ Here you will find all the info about how to use my mods and what each part cons
   - [Badge fix pack]()
   - [Historical badges]()
 - [What Patreon gets you]()  
-  - 
+  - a
 - [FAQ?]()  
