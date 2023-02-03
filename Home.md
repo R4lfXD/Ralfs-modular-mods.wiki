@@ -13,7 +13,6 @@ Here you will find all the info about how to use my mods and what each part cons
   - [Youth pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Youth-pack)
   - [?? pack]()
   - [Badge fix pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Badge-fix-pack)
-  - [Historical badges]()
-- [What Patreon gets you]()  
-  - a
-- [FAQ?]()  
+  - [Historical badges](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Historical-badges)
+- [What Patreon gets you](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/What-Patreon-gets-you)  
+- [FAQ?](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/FAQ)  
