@@ -8,11 +8,11 @@ Here you will find all the info about how to use my mods and what each part cons
 - [Compatibility](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Compatibility)
 - Mod package types 
   - [Finance pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Finance-pack)
-  - [Growth pack]()
-  - [Simulation pack]()
-  - [Youth pack]()
+  - [Growth pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Growth-pack)
+  - [Simulation pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Simulation-pack)
+  - [Youth pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Youth-pack)
   - [?? pack]()
-  - [Badge fix pack]()
+  - [Badge fix pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Badge-fix-pack)
   - [Historical badges]()
 - [What Patreon gets you]()  
   - a
