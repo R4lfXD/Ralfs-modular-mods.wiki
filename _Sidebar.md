@@ -1,4 +1,5 @@
 - Home
-- Quick guide + All in One
-- Mod package types and compatibility
-  - Finance 
+- [Quick guide + All in One](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Quick-guide---All-in-One)
+- [Compatibility](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Compatibility)
+- Mod package types
+  - [Finance pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Finance-pack)
