@@ -8,3 +8,5 @@
   - [Youth pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Youth-pack)  
   -  
   - [Badge fix pack](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Badge-fix-pack)
+  - [Historical badges](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Historical-badges)
+- [What Patreon gets you](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/What-Patreon-gets-you) 
