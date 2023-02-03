@@ -1,4 +1,4 @@
-- Home(https://github.com/R4lfXD/Ralfs-modular-mods/wiki)
+- [Home](https://github.com/R4lfXD/Ralfs-modular-mods/wiki)
 - [Quick guide + All in One](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Quick-guide---All-in-One)
 - [Compatibility](https://github.com/R4lfXD/Ralfs-modular-mods/wiki/Compatibility)
 - Mod package types
